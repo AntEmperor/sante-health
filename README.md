@@ -1,5 +1,6 @@
 ﻿# Santé — Healthcare Capacity & Resource Intelligence Platform
-**10Alytics Global Hackathon 2026 | Track 1 (Healthcare & SDG 12) | Team 217**
+**10Alytics Global Hackathon 2026 | Track 1 (Healthcare & SDG 12) | Matched Team 217**
+- **Team Members:** Chukwuerike Charles Anara (Team Lead), Richard Ifeanyi Goddy, Treasure Chinemerem Ejike
 
 - **Live Deployed Application:** https://antemperor.github.io/sante-health/
 - **Companion Data-Engineering & FastAPI Query Module:** https://github.com/WRICHY01/health_project
