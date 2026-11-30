@@ -4,6 +4,7 @@
 
 - **Live Deployed Application:** https://antemperor.github.io/sante-health/
 - **Companion Data-Engineering & FastAPI Query Module:** https://github.com/WRICHY01/health_project
+- **Demo Video:** https://drive.google.com/file/d/1DiMn3UeW2S8zoIZAYs9AH8lK_iWfcw2x/view?usp=drive_link
 
 ## 1. Problem Statement & Alignment with Hackathon Theme
 Under the theme **"Expanding Production in the Face of Environmental Responsibility"**, Track 1 asks how healthcare providers can expand patient capacity and resource availability while reducing wastage, unnecessary procurement, and environmental impact.
